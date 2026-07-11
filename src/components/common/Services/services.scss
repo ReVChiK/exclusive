@@ -1,0 +1,67 @@
+@use "@SASS/mixins/fonts";
+
+.services__container {
+  max-width: 1170px;
+  margin: auto;
+  padding-top: 140px;
+}
+
+.services__cards {
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+}
+
+.service__card {
+  max-width: 256px;
+  margin: auto;
+  text-align: center;
+}
+
+.service__card-layout {
+  width: 80px;
+  height: 80px;
+  padding: 11px;
+  border-radius: 50%;
+  background-color: rgba($color: #2f2e30, $alpha: 0.3);
+  margin: auto;
+}
+
+.service__card-image {
+  padding: 9px;
+  border-radius: 50%;
+  background-color: #000000;
+}
+
+.service__card-title {
+  @include fonts.Poppins(600, normal);
+  font-size: 20px;
+  line-height: 28px;
+  text-transform: uppercase;
+  color: #000000;
+  margin-top: 24px;
+}
+
+.service__card-text {
+  font-size: 14px;
+  line-height: 21px;
+  color: #000000;
+  margin-top: 8px;
+}
+
+@media screen and (max-width: 1024px) {
+  .services__container {
+    max-width: none;
+    padding: 60px 15px 0 15px;
+  }
+}
+
+@media screen and (max-width: 768px) {
+  .services__cards {
+    flex-direction: column;
+  }
+
+  .service__card:nth-last-child(n + 2) {
+    margin-bottom: 30px;
+  }
+}

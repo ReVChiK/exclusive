@@ -1,0 +1,21 @@
+@use "@SASS/mixins/fonts";
+
+.chapter {
+  display: flex;
+  align-items: center;
+}
+
+.chapter__highlight {
+  width: 20px;
+  height: 40px;
+  border-radius: 4px;
+  background-color: #db4444;
+}
+
+.chapter__text {
+  @include fonts.Poppins(600, normal);
+  font-size: 16px;
+  line-height: 20px;
+  color: #db4444;
+  margin-left: 16px;
+}

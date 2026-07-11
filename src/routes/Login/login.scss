@@ -1,0 +1,103 @@
+@use "@SASS/mixins/fonts";
+
+.login__container {
+  max-width: 1170px;
+  margin: auto;
+  padding-top: 60px;
+}
+
+.login__content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.login__form {
+  max-width: 371px;
+}
+
+.login__image {
+  max-width: 700px;
+}
+
+.login__form-title {
+  @include fonts.Inter(500);
+  font-size: 36px;
+  line-height: 30px;
+  letter-spacing: 4%;
+  color: #000000;
+}
+
+.login__form-info {
+  font-size: 16px;
+  line-height: 24px;
+  color: #000000;
+  margin-top: 24px;
+  margin-bottom: 48px;
+}
+
+.login__form-error {
+  font-size: 14px;
+  line-height: 21px;
+  color: #db4444;
+  padding: 10px;
+  border-radius: 4px;
+  background-color: rgba($color: #db4444, $alpha: 0.4);
+  margin-bottom: 20px;
+}
+
+.login__form-group:nth-last-child(n + 2) {
+  margin-bottom: 40px;
+}
+
+.login__form-input {
+  width: 100%;
+  font-size: 16px;
+  line-height: 24px;
+  color: #000000;
+  padding-bottom: 8px;
+  border-bottom: 1px solid rgba($color: #000000, $alpha: 0.5);
+}
+
+.login__form-submit {
+  @include fonts.Poppins(500, normal);
+  max-width: 143px;
+  font-size: 16px;
+  line-height: 24px;
+  color: #fafafa;
+  padding: 16px 48px;
+  border-radius: 4px;
+  background-color: #db4444;
+  transition: background-color 0.3s ease;
+  &:hover {
+    background-color: #e07575;
+  }
+}
+
+.login__form-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.login__form-link {
+  font-size: 16px;
+  line-height: 24px;
+  color: #db4444;
+  text-decoration: none;
+  transition: color 0.3s ease;
+  &:hover {
+    color: #e07575;
+  }
+}
+
+@media screen and (max-width: 1024px) {
+  .login__container {
+    max-width: none;
+    padding: 60px 15px 0 15px;
+  }
+
+  .login__content {
+    justify-content: center;
+  }
+}

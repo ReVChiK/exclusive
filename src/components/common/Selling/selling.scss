@@ -1,0 +1,183 @@
+@use "@SASS/mixins/fonts";
+
+.selling__container {
+  max-width: 1170px;
+  margin: auto;
+  padding-top: 70px;
+}
+
+.selling__head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 20px;
+}
+
+.selling__title {
+  @include fonts.Inter(600);
+  font-size: 36px;
+  line-height: 48px;
+  letter-spacing: 4%;
+  color: #000000;
+}
+
+.selling__link {
+  @include fonts.Poppins(500, normal);
+  display: block;
+  font-size: 16px;
+  line-height: 24px;
+  color: #fafafa;
+  padding: 16px 48px;
+  border-radius: 4px;
+  background-color: #db4444;
+  text-decoration: none;
+  transition: background-color 0.3s ease;
+  &:hover {
+    background-color: #e07575;
+  }
+}
+
+.selling__cards {
+  margin-top: 60px;
+  overflow: hidden;
+}
+
+.selling__cards-layout {
+  display: flex;
+}
+
+.selling__card {
+  flex-shrink: 0;
+  width: 270px;
+  border-radius: 4px;
+  overflow: hidden;
+  position: relative;
+  &:nth-last-child(n + 2) {
+    margin-right: 30px;
+  }
+}
+
+.selling__card-sale {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  font-size: 12px;
+  line-height: 18px;
+  color: #fafafa;
+  padding: 4px 12px;
+  border-radius: 4px;
+  background-color: #db4444;
+}
+
+.selling__card-new {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  font-size: 12px;
+  line-height: 18px;
+  color: #fafafa;
+  padding: 4px 12px;
+  border-radius: 4px;
+  background-color: #00ff66;
+}
+
+.selling__card-top {
+  height: 250px;
+  overflow: hidden;
+  &:hover .selling__card-cart {
+    transform: translateY(-52px);
+  }
+}
+
+.selling__card-button {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  padding: 10px 9px;
+  border-radius: 50%;
+  background-color: #f5f5f5;
+}
+
+.selling__card-image {
+  display: block;
+  margin: auto;
+  padding: 35px 40px;
+}
+
+.selling__card-cart {
+  @include fonts.Poppins(500, normal);
+  width: 100%;
+  font-size: 16px;
+  line-height: 24px;
+  color: #ffffff;
+  padding: 8px 0 9px 0;
+  border-bottom-left-radius: 4px;
+  border-bottom-right-radius: 4px;
+  background-color: #000000;
+  transform: translateY(-10px);
+  transition: transform 0.3s ease;
+}
+
+.selling__card-information {
+  padding: 12px;
+  background-color: #f5f5f5;
+}
+
+.selling__card-name {
+  @include fonts.Poppins(500, normal);
+  display: block;
+  line-clamp: 1;
+  display: -webkit-box;
+  -webkit-line-clamp: 1;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  font-size: 16px;
+  line-height: 24px;
+  color: #000000;
+  text-decoration: none;
+  padding-top: 16px;
+}
+
+.selling__card-prices {
+  margin-top: 8px;
+}
+
+.selling__card-price {
+  @include fonts.Poppins(500, normal);
+  font-size: 16px;
+  line-height: 24px;
+}
+
+.selling__card-price--new {
+  color: #db4444;
+}
+
+.selling__card-price--old {
+  color: rgba($color: #000000, $alpha: 0.5);
+  text-decoration: line-through;
+  margin-left: 12px;
+}
+
+@media screen and (max-width: 1024px) {
+  .selling__container {
+    max-width: none;
+    padding: 60px 15px 0 15px;
+  }
+}
+
+@media screen and (max-width: 540px) {
+  .selling__head {
+    flex-direction: column;
+    align-items: unset;
+  }
+  .selling__title {
+    max-width: 300px;
+  }
+
+  .selling__link {
+    max-width: 234px;
+    margin-right: auto;
+    text-align: center;
+    margin-top: 15px;
+  }
+}

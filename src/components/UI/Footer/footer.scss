@@ -1,0 +1,129 @@
+@use "@SASS/mixins/fonts";
+
+.footer {
+  margin-top: 140px;
+  background-color: #000000;
+}
+
+.footer__container {
+  max-width: 1170px;
+  margin: auto;
+  padding-top: 80px;
+  padding-bottom: 24px;
+}
+
+.footer::after {
+  content: "";
+  display: block;
+  width: 100%;
+  height: 1px;
+  transform: translateY(-64px);
+  background-color: rgba($color: #ffffff, $alpha: 0.4);
+}
+
+.footer__top {
+  display: flex;
+}
+
+.footer__item {
+  max-width: 217px;
+  display: flex;
+  flex-direction: column;
+  &:nth-last-child(n + 2) {
+    margin-right: 87px;
+  }
+}
+
+.footer__text {
+  font-size: 16px;
+  line-height: 24px;
+  color: #fafafa;
+  margin-top: 24px;
+}
+
+.footer__email {
+  margin-top: 16px;
+  position: relative;
+}
+
+.footer__input {
+  width: 100%;
+  font-size: 16px;
+  line-height: 24px;
+  color: #fafafa;
+  padding: 12px 61px 12px 16px;
+  border: 1.5px solid #fafafa;
+  border-radius: 4px;
+  background-color: transparent;
+}
+
+.footer__input-icon {
+  position: absolute;
+  top: 12px;
+  right: 15px;
+  &:hover {
+    cursor: pointer;
+  }
+}
+
+.footer__item-title {
+  @include fonts.Poppins(500, normal);
+  font-size: 20px;
+  line-height: 28px;
+  color: #fafafa;
+}
+
+.footer__list {
+  margin-top: 24px;
+}
+
+.footer__list-item {
+  font-size: 16px;
+  line-height: 24px;
+  color: #fafafa;
+  &:nth-last-child(n + 2) {
+    margin-bottom: 16px;
+  }
+}
+
+.footer__list-link {
+  font-size: 16px;
+  line-height: 24px;
+  color: #fafafa;
+  text-decoration: none;
+}
+
+.footer__bottom {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 60px;
+}
+
+.footer__copyright {
+  font-size: 16px;
+  line-height: 24px;
+  color: rgba($color: #ffffff, $alpha: 0.4);
+  margin-left: 6px;
+}
+
+@media screen and (max-width: 1024px) {
+  .footer__container {
+    max-width: none;
+    padding: 60px 15px 24px 15px;
+  }
+}
+
+@media screen and (max-width: 930px) {
+  .footer__top {
+    max-width: 225px;
+    margin: auto;
+    flex-direction: column;
+    justify-content: center;
+  }
+
+  .footer__item:nth-last-child(n + 2) {
+    margin-right: 0;
+    margin-bottom: 87px;
+  }
+}

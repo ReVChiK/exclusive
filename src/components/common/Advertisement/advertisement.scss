@@ -1,0 +1,63 @@
+@use "@SASS/mixins/fonts";
+
+.advertisement__container {
+  max-width: 1170px;
+  margin: auto;
+  display: flex;
+  padding-top: 40px;
+}
+
+.advertisement__menu {
+  width: 217px;
+  margin-right: 16px;
+}
+
+.advertisement__menu-item:nth-last-child(n + 2) {
+  margin-bottom: 16px;
+}
+
+.advertisement__menu-link {
+  font-size: 16px;
+  line-height: 24px;
+  color: #000000;
+  text-decoration: none;
+  &:hover {
+    text-decoration-line: underline;
+    text-underline-offset: 4px;
+    text-decoration-color: rgba($color: #000000, $alpha: 0.3);
+  }
+}
+
+@media screen and (max-width: 1024px) {
+  .advertisement__container {
+    max-width: none;
+    flex-direction: column;
+    padding: 40px 15px 0 15px;
+  }
+
+  .advertisement__menu {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+    justify-content: center;
+    width: 100%;
+    margin-right: 0;
+  }
+
+  .advertisement__menu-item {
+    text-align: center;
+  }
+
+  .advertisement__item {
+    flex: 0 1 100%;
+    &:nth-last-child(n + 2) {
+      margin-right: 120px;
+    }
+  }
+}
+
+@media screen and (max-width: 768px) {
+  .advertisement {
+    display: none;
+  }
+}

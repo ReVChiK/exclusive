@@ -1,0 +1,6 @@
+@use "scss-reset";
+@use "@SASS/mixins/fonts";
+
+body {
+  @include fonts.Poppins(400, normal);
+}
