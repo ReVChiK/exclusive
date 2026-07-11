@@ -1,0 +1,115 @@
+@use "@SASS/mixins/fonts";
+
+.offer__container {
+  max-width: 1170px;
+  margin: auto;
+  padding-top: 140px;
+}
+
+.offer__banner {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  padding: 37px 44px 43px 56px;
+  background-color: #000000;
+}
+
+.offer__information {
+  max-width: 443px;
+}
+
+.offer__categories {
+  @include fonts.Poppins(600, normal);
+  font-size: 16px;
+  line-height: 20px;
+  color: #00ff66;
+}
+
+.offer__title {
+  @include fonts.Inter(600);
+  font-size: 48px;
+  line-height: 60px;
+  color: #fafafa;
+  margin-top: 32px;
+}
+
+.offer__timer {
+  display: flex;
+  align-items: center;
+  margin-top: 32px;
+}
+
+.offer__timer .timer-item:nth-last-child(n + 2) {
+  margin-right: 24px;
+}
+
+.offer__days,
+.offer__hours,
+.offer__minutes,
+.offer__seconds {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column-reverse;
+  max-width: none !important;
+  width: 60px;
+  height: 60px;
+  padding: 14px 10px;
+  border-radius: 50%;
+  background-color: #ffffff;
+}
+
+.offer__days > .timer-current,
+.offer__hours > .timer-current,
+.offer__minutes > .timer-current,
+.offer__seconds > .timer-current {
+  @include fonts.Poppins(600, normal);
+  font-size: 16px;
+  line-height: 20px;
+  margin-top: 0;
+}
+
+.offer__days > .timer-text,
+.offer__hours > .timer-text,
+.offer__minutes > .timer-text,
+.offer__seconds > .timer-text {
+  @include fonts.Poppins(400, normal);
+  font-size: 11px;
+  line-height: 18px;
+}
+
+.offer__button {
+  @include fonts.Poppins(500, normal);
+  display: inline-block;
+  font-size: 16px;
+  line-height: 24px;
+  color: #fafafa;
+  padding: 16px 48px;
+  border-radius: 4px;
+  background-color: #00ff66;
+  margin-top: 40px;
+}
+
+.offer__image {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 500px;
+  height: 500px;
+  border-radius: 50%;
+  filter: drop-shadow(0px 0px 150px #d9d9d9);
+  margin-left: 27px;
+}
+
+@media screen and (max-width: 1024px) {
+  .offer__container {
+    max-width: none;
+    padding: 60px 15px 0 15px;
+  }
+}
+
+@media screen and (max-width: 768px) {
+  .offer {
+    display: none;
+  }
+}

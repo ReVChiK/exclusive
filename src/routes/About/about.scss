@@ -1,0 +1,120 @@
+@use "@SASS/mixins/fonts";
+
+.about__container {
+  max-width: 1170px;
+  margin: auto;
+  padding-top: 80px;
+}
+
+.about__content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.about__information {
+  max-width: 525px;
+}
+
+.about__title {
+  @include fonts.Inter(600);
+  font-size: 54px;
+  line-height: 64px;
+  letter-spacing: 6%;
+  color: #000000;
+  margin-bottom: 40px;
+}
+
+.about__description {
+  font-size: 16px;
+  line-height: 24px;
+  color: #000000;
+  &:nth-last-child(n + 2) {
+    margin-bottom: 24px;
+  }
+}
+
+.about__image {
+  max-width: 620px;
+}
+
+// members
+
+.members__container {
+  max-width: 1170px;
+  margin: auto;
+  padding-top: 140px;
+}
+
+.members__cards {
+  display: flex;
+  align-items: center;
+}
+
+.members__card {
+  width: 370px;
+  border-radius: 4px;
+  overflow: hidden;
+  &:nth-last-child(n + 2) {
+    margin-right: 30px;
+  }
+}
+
+.members__preview {
+  height: 430px;
+  padding: 38px 22px 0 22px;
+  background-color: #f5f5f5;
+  overflow: hidden;
+}
+
+.members__preview-image {
+  display: block;
+  margin: auto;
+}
+
+.members__information {
+  margin-top: 32px;
+}
+
+.members__information-name {
+  @include fonts.Inter(500);
+  font-size: 32px;
+  line-height: 30px;
+  letter-spacing: 4%;
+}
+
+.members__information-role {
+  font-size: 16px;
+  line-height: 24px;
+  margin-top: 8px;
+}
+
+@media screen and (max-width: 1024px) {
+  .about__container {
+    max-width: none;
+    padding: 60px 15px 0 15px;
+  }
+
+  .about__content {
+    flex-direction: column;
+  }
+
+  .about__image {
+    max-width: 100%;
+    margin-top: 32px;
+  }
+
+  .members__container {
+    max-width: none;
+    padding: 140px 15px 0 15px;
+  }
+
+  .members__cards {
+    flex-direction: column;
+  }
+
+  .members__card:nth-last-child(n + 2) {
+    margin-right: 0;
+    margin-bottom: 30px;
+  }
+}

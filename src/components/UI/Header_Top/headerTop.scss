@@ -1,0 +1,30 @@
+@use "../../../assets/sass/mixins/fonts";
+
+.header__top {
+  padding: 15px 0;
+  background-color: #000000;
+}
+
+.header__top-text {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 14px;
+  line-height: 21px;
+  color: #fafafa;
+}
+
+.header__top-link {
+  @include fonts.Poppins(600, normal);
+  display: block;
+  font-size: 14px;
+  line-height: 24px;
+  color: #fafafa;
+  margin-left: 8px;
+}
+
+@media screen and (max-width: 768px) {
+  .header__top {
+    padding: 15px;
+  }
+}

@@ -1,0 +1,9 @@
+@use "@SASS/mixins/fonts";
+
+.header__logo,
+.footer__logo {
+  @include fonts.Inter(700);
+  font-size: 24px;
+  line-height: 24px;
+  text-decoration: none;
+}

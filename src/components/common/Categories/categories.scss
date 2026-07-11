@@ -1,0 +1,113 @@
+@use "@SASS/mixins/fonts";
+
+.categories__container {
+  max-width: 1170px;
+  margin: auto;
+  padding-top: 80px;
+  &::after {
+    content: "";
+    display: block;
+    width: 100%;
+    height: 1px;
+    background-color: rgba($color: #000000, $alpha: 0.3);
+    margin-top: 60px;
+  }
+}
+
+.categories__head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 20px;
+}
+
+.categories__title {
+  @include fonts.Inter(600);
+  font-size: 36px;
+  line-height: 48px;
+  letter-spacing: 4%;
+  color: #000000;
+}
+
+.categories__button {
+  width: 46px;
+  height: 46px;
+  border-radius: 50%;
+  background-color: #f5f5f5;
+  &:nth-last-child(n + 2) {
+    margin-right: 8px;
+  }
+}
+
+.categories__items {
+  display: flex;
+  align-items: center;
+  margin-top: 60px;
+}
+
+.category {
+  display: block;
+  width: 170px;
+  padding: 25px 0px;
+  border: 1px solid rgba($color: #000000, $alpha: 0.3);
+  border-radius: 4px;
+  text-align: center;
+  text-decoration: none;
+  transition: background-color 0.3s ease;
+  &:hover {
+    background-color: #db4444;
+  }
+  &:nth-last-child(n + 2) {
+    margin-right: 30px;
+  }
+}
+
+.category:hover .category__text {
+  color: #f5f5f5;
+}
+
+.category:hover > i {
+  color: #f5f5f5;
+}
+
+.category > i {
+  font-size: 64px;
+  color: #000000;
+  transition: color 0.3s ease;
+}
+
+.category__text {
+  font-size: 16px;
+  line-height: 24px;
+  color: #000000;
+  transition: color 0.3s ease;
+  margin-top: 16px;
+}
+
+@media screen and (max-width: 1024px) {
+  .categories__container {
+    max-width: none;
+    padding: 60px 15px 0 15px;
+  }
+
+  .categories__items {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+    justify-content: center;
+  }
+
+  .category {
+    width: 100%;
+    margin: auto;
+    &:nth-last-child(n + 2) {
+      margin-right: 0;
+    }
+  }
+}
+
+@media screen and (max-width: 540px) {
+  .categories__items {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
